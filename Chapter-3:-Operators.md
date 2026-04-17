@@ -1,4 +1,4 @@
-deathfruit provides a full suite of evaluation tools, like `eval`, `cmp` and `min`. In fact, deathfruit has the most tools for number evaluation.
+deathfruit provides a full suite of evaluation tools, like `eval`, `cmp` and `min`. In fact, deathfruit has the most tools for number evaluation then any other features it can do.
 
 # min
 `min` requires 2 arguments, x and y, they must be integers or deathfruit explodes.
@@ -12,7 +12,7 @@ What that code does, it prints the smaller number to the console
 [INFO] 04
 1
 ```
-Remember, 01 means checking arg count, 02 means collecting args, 04 means executing.
+Remember, `01` means checking arg count, `02` means collecting args, `04` means executing.
 <br>
 if the numbers are the same, `min` simply prints `=`
 
@@ -42,4 +42,3 @@ will output
 [INFO] 04
 <
 ```
-if they're the same, it outputs a `=`
