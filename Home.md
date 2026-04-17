@@ -16,7 +16,7 @@ df version
 ```
 for me this returns
 ```bash
-[INFO] v0.0.5
+[INFO] v0.0.6
 ```
 
 We hope you have fun reading!
