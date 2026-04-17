@@ -5,11 +5,13 @@ deathfruit's input and output are extremly similar to `ruby`, to output text you
 df puts "Hello, world!"
 ```
 that will return:
-```
+```text
 [INFO] 01
 [INFO] 02
 Hello world!
 ```
+congrats, you just wrote your first deathfruit command!
+
 Now what `[INFO] 01` means, is that deathfruit is now checking the argument count, since `puts` requires at least 2 arguments to run (`puts` and `str`) the start of the if statement would be `if args.len() > 2`, now `[INFO] 02` means "collecting the arguments", so it just needs to collect `&args[2]` which is the string to print,
 
 ### gets
@@ -18,7 +20,7 @@ gets is a function that requires 1 argument, that one being the prompt (but tech
 df gets ">"
 ```
 that should return
-```
+```text
 [INFO] 01
 [INFO] 02
 [INFO] 04
