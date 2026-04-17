@@ -21,7 +21,7 @@ e
 e
 ```
 then `find` will return
-```bash
+```text
 [WARN] 01
 ```
 Now what does `find` do? Well put it simply, find searches a file for a substring, if a match is found, it prints the matching line
