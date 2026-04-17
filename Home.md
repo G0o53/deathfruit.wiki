@@ -10,5 +10,13 @@ firstly, make sure you have rust installed, then you can just
 cargo install deathfruit
 ```
 that will install the `df` binary.
+now run
+```ruby
+df version
+```
+for me this returns
+```bash
+[INFO] v0.0.5
+```
 
 We hope you have fun reading!
