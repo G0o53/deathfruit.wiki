@@ -24,9 +24,7 @@ then `find` will return
 ```text
 [WARN] 01
 ```
-Now what does `find` do? Well put it simply, find searches a file for a substring, if a match is found, it prints the matching line
-<br>
-What does `[WARN] 01` mean? Well, it just means "not found, exiting gracefully"
+Now what does `find` do? Well put it simply, find searches a file for a substring, if a match is found, it prints the matching line and exits. What does `[WARN] 01` mean? Well, it just means "not found, exiting gracefully"
 
 ## read
 `read` needs 2 arguments, the file, and the wanted line number.
