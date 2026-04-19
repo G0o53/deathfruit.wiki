@@ -42,3 +42,17 @@ will output
 [INFO] 04
 <
 ```
+
+# chalk
+`chalk` is a simple calculator, supporting: addition, subtraction, division and multiplication!
+```ruby
+df chalk 1 + 1
+```
+that returns
+```text
+[INFO] 01
+[INFO] 02
+[INFO] 04
+2
+```
+It's very similar for every other operation
